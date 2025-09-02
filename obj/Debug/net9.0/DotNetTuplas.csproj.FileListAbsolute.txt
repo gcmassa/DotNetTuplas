@@ -1,0 +1,14 @@
+C:\Users\Giancarlo\programacao\DotNetTuplas\bin\Debug\net9.0\DotNetTuplas.exe
+C:\Users\Giancarlo\programacao\DotNetTuplas\bin\Debug\net9.0\DotNetTuplas.deps.json
+C:\Users\Giancarlo\programacao\DotNetTuplas\bin\Debug\net9.0\DotNetTuplas.runtimeconfig.json
+C:\Users\Giancarlo\programacao\DotNetTuplas\bin\Debug\net9.0\DotNetTuplas.dll
+C:\Users\Giancarlo\programacao\DotNetTuplas\bin\Debug\net9.0\DotNetTuplas.pdb
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.AssemblyInfoInputs.cache
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.AssemblyInfo.cs
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.csproj.CoreCompileInputs.cache
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.dll
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\refint\DotNetTuplas.dll
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.pdb
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\DotNetTuplas.genruntimeconfig.cache
+C:\Users\Giancarlo\programacao\DotNetTuplas\obj\Debug\net9.0\ref\DotNetTuplas.dll

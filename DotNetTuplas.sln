@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTuplas", "DotNetTuplas.csproj", "{4991284A-5DE0-0508-F97F-85A6F758F9BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4991284A-5DE0-0508-F97F-85A6F758F9BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4991284A-5DE0-0508-F97F-85A6F758F9BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4991284A-5DE0-0508-F97F-85A6F758F9BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4991284A-5DE0-0508-F97F-85A6F758F9BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {547CA0D0-B37C-402F-A52C-AF5E98062416}
+	EndGlobalSection
+EndGlobal
